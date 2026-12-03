@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceron Motors · Autos de lujo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="logo">CERON <span>MOTORS</span></strong>
+  <button id="abrir">Mi selección (<span id="cuenta">0</span>)</button>
+</header>
+<section class="hero">
+  <p class="eti">Proyecto escolar · Tienda de demostración</p>
+  <h1>Autos de lujo y alto desempeño</h1>
+  <p>Antonio Ceron · Interfaces Avanzadas</p>
+  <a href="#catalogo">Ver catálogo</a>
+</section>
+<main id="catalogo">
+  <div class="filtros">
+    <input id="buscar" type="search" placeholder="Buscar marca o modelo" aria-label="Buscar">
+    <select id="tipo" aria-label="Tipo"><option value="">Todos los tipos</option><option>Deportivo</option><option>Sedán</option><option>SUV</option><option>Eléctrico</option></select>
+    <select id="orden" aria-label="Orden"><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select>
+  </div>
+  <div id="lista" class="rejilla"></div>
+</main>
+<dialog id="panel">
+  <h2>Mi selección</h2>
+  <div id="items"></div>
+  <p class="total">Total estimado: <b id="total"></b></p>
+  <p class="nota">Es una simulación: no se cobra ni se piden datos.</p>
+  <button id="cerrar">Cerrar</button>
+</dialog>
+<footer>
+  <p><b>Antonio Ceron</b> · Interfaces Avanzadas</p>
+  <p>Proyecto escolar sin fines comerciales y sin relación con las marcas mencionadas. No se venden autos.</p>
+  <p>Precios de lista iniciales en dólares (USD), consultados el 3 de diciembre de 2026 en Porsche, Kelley Blue Book, Carfax, Edmunds y TrueCar. Pueden variar por versión, impuestos, envío y país. Las siluetas son ilustrativas.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
